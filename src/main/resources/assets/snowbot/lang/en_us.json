@@ -1,0 +1,12 @@
+{
+  "key.snowbot.toggle": "Toggle SnowBot",
+  "key.snowbot.open_menu": "Open SnowBot Settings",
+  "category.snowbot": "SnowBot",
+  "screen.snowbot.title": "SnowBot Settings",
+  "screen.snowbot.enabled": "Bot enabled",
+  "screen.snowbot.disabled": "Bot disabled",
+  "screen.snowbot.work_key": "Work key",
+  "screen.snowbot.toggle_key": "Toggle key",
+  "screen.snowbot.save": "Save",
+  "screen.snowbot.close": "Close"
+}
