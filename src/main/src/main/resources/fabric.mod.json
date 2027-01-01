@@ -1,1 +1,19 @@
-{}
+{
+  "schemaVersion": 1,
+  "id": "snowbot",
+  "version": "${version}",
+  "name": "SnowBot",
+  "description": "Configurable snow-work assistant for Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.snowbot.SnowBotClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
