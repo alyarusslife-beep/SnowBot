@@ -1,0 +1,12 @@
+{
+  "key.snowbot.toggle": "Включить/выключить SnowBot",
+  "key.snowbot.open_menu": "Открыть настройки SnowBot",
+  "category.snowbot": "SnowBot",
+  "screen.snowbot.title": "Настройки SnowBot",
+  "screen.snowbot.enabled": "Бот включён",
+  "screen.snowbot.disabled": "Бот выключен",
+  "screen.snowbot.work_key": "Клавиша работы",
+  "screen.snowbot.toggle_key": "Клавиша включения",
+  "screen.snowbot.save": "Сохранить",
+  "screen.snowbot.close": "Закрыть"
+}
